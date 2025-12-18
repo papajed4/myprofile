@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jedidiah Anakhu - Portfolio</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bad+Script&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Keania+One&family=Sirin+Stencil&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top custom-nav">
+        <div class="container">
+            <a class="navbar-brand fw-bold logotext" href="#home">JED</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse titletext" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="btn contact-btn ms-lg-2">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero titletext" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- TEXT -->
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h1>Hi, I'm <span>JEDIDIAH</span></h1>
+                    <h4 class="mt-3">Web Developer & UI Designer</h4>
+                    <p class="mt-3">
+                        I build clean, responsive websites that actually convert.
+                    </p>
+
+                    <div class="hero-socials mt-4 justify-content-center justify-content-lg-start">
+                        <a href="https://github.com/papajed4" target="_blank"><i class="bi bi-github"></i></a>
+                        <a href="https://x.com/screwranger" target="_blank"><i class="bi bi-twitter-x"></i></a>
+                        <a href="https://instagram.com/itsalllog1c" target="_blank"><i class="bi bi-instagram"></i></a>
+                        <a href="https://wa.me/2347086053139" target="_blank"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+
+
+                    <a href="#projects" class="btn btn-main btn-lg mt-4">
+                        View My Work
+                    </a>
+                </div>
+
+                <!-- IMAGE -->
+                <div class="col-lg-6 d-none d-lg-flex align-items-center justify-content-center">
+                    <img src="profile.png" alt="Jedidiah" class="hero-img img-fluid">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="position-relative text-light py-5 titletext">
+        <!-- Overlay for brown fade -->
+        <div class="overlay position-absolute top-0 start-0 w-100 h-100"></div>
+
+        <div class="container text-center position-relative py-5">
+            <h2 class="fw-bold mb-4">ABOUT ME</h2>
+
+            <p class="mx-auto" style="max-width: 760px;">
+                I’m Jed, a front-end web developer who enjoys turning ideas into clean,
+                responsive, and user-friendly websites. I focus on building layouts that
+                look good on every screen and feel smooth to use.
+            </p>
+
+            <p class="mx-auto mt-3" style="max-width: 760px;">
+                I work mainly with <strong class="insidetext">HTML</strong>, <strong class="insidetext">CSS</strong>,
+                and
+                <strong class="insidetext">Bootstrap 5</strong>, with a growing understanding of
+                <strong class="insidetext">JavaScript</strong>, <strong class="insidetext">PHP</strong>, <strong
+                    class="insidetext">MySQL</strong>, and <strong class="insidetext">Python</strong>
+                for
+                dynamic features.
+                My goal is simple — create websites that are fast, modern, and actually
+                useful.
+            </p>
+        </div>
+
+        <!-- Background image -->
+        <img src="bgabout.jpg" class="bg-img position-absolute top-0 start-0 w-100 h-100" alt="Background">
+    </section>
+
+    <!-- SKILLS -->
+    <section class="py-5" id="skills">
+        <div class="container text-center titletext">
+            <h2 class="fw-bold mb-4" data-aos="fade-up">SKILLS</h2>
+
+            <div class="row g-4 justify-content-center">
+
+                <!-- HTML5 -->
+                <div class="col-4 col-md-2" data-aos="zoom-in">
+                    <div class="skill-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" width="60" height="60">
+                            <path
+                                d="M0 32L34.9 427.8 191.5 480 349.1 427.8 384 32 0 32zM308.2 159.9l-183.8 0 4.1 49.4 175.6 0-13.6 148.4-97.9 27 0 .3-1.1 0-98.7-27.3-6-75.8 47.7 0 3.5 38.1 53.5 14.5 53.7-14.5 6-62.2-166.9 0-12.8-145.6 241.1 0-4.4 47.7z" />
+                        </svg>
+                    </div>
+                    <p>HTML5</p>
+                </div>
+
+                <!-- CSS3 -->
+                <div class="col-4 col-md-2" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="skill-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" width="60" height="60">
+                            <path
+                                d="M0 32L34.9 427.8 192 480 349.1 427.8 384 32 0 32zm313.1 80l-4.8 47.3-115.3 49.3-.3 .1 111.5 0-12.8 146.6-98.2 28.7-98.8-29.2-6.4-73.9 48.9 0 3.2 38.3 52.6 13.3 54.7-15.4 3.7-61.6-166.3-.5 0-.1-.2 .1-3.6-46.3 112.1-46.7 6.5-2.7-122.9 0-5.8-47.3 242.2 0z" />
+                        </svg>
+                    </div>
+                    <p>CSS3</p>
+                </div>
+
+                <!-- Bootstrap -->
+                <div class="col-4 col-md-2" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="skill-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" width="60" height="60">
+                            <path
+                                d="M333.5 201.4c0-22.1-15.6-34.3-43-34.3l-50.4 0 0 71.2 42.5 0c32.8-.1 50.9-13.3 50.9-36.9zM517 188.6c-9.5-30.9-10.9-68.8-9.8-98.1 1.1-30.5-22.7-58.5-54.7-58.5L123.7 32c-32.1 0-55.8 28.1-54.7 58.5 1 29.3-.3 67.2-9.8 98.1-9.6 31-25.7 50.6-52.2 53.1l0 28.5c26.4 2.5 42.6 22.1 52.2 53.1 9.5 30.9 10.9 68.8 9.8 98.1-1.1 30.5 22.7 58.5 54.7 58.5l328.7 0c32.1 0 55.8-28.1 54.7-58.5-1-29.3 .3-67.2 9.8-98.1 9.6-31 25.7-50.6 52.1-53.1l0-28.5c-26.3-2.5-42.5-22.1-52-53.1zM300.2 375.1l-97.9 0 0-238.3 97.4 0c43.3 0 71.7 23.4 71.7 59.4 0 25.3-19.1 47.9-43.5 51.8l0 1.3c33.2 3.6 55.5 26.6 55.5 58.3 0 42.1-31.3 67.5-83.2 67.5zm-10-108.7l-50.1 0 0 78.4 52.3 0c34.2 0 52.3-13.7 52.3-39.5 0-25.7-18.6-38.9-54.5-38.9z" />
+                        </svg>
+                    </div>
+                    <p>Bootstrap 5</p>
+                </div>
+
+                <!-- JavaScript -->
+                <div class="col-4 col-md-2" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="skill-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="60" height="60">
+                            <path
+                                d="M0 32l0 448 448 0 0-448-448 0zM243.8 381.4c0 43.6-25.6 63.5-62.9 63.5-33.7 0-53.2-17.4-63.2-38.5L152 385.7c6.6 11.7 12.6 21.6 27.1 21.6 13.8 0 22.6-5.4 22.6-26.5l0-143.1 42.1 0 0 143.7zm99.6 63.5c-39.1 0-64.4-18.6-76.7-43L301 382.1c9 14.7 20.8 25.6 41.5 25.6 17.4 0 28.6-8.7 28.6-20.8 0-14.4-11.4-19.5-30.7-28l-10.5-4.5c-30.4-12.9-50.5-29.2-50.5-63.5 0-31.6 24.1-55.6 61.6-55.6 26.8 0 46 9.3 59.8 33.7L368 290c-7.2-12.9-15-18-27.1-18-12.3 0-20.1 7.8-20.1 18 0 12.6 7.8 17.7 25.9 25.6l10.5 4.5c35.8 15.3 55.9 31 55.9 66.2 0 37.8-29.8 58.6-69.7 58.6z" />
+                        </svg>
+                    </div>
+                    <p>JavaScript</p>
+                </div>
+
+                <!-- GitHub -->
+                <div class="col-4 col-md-2" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="skill-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="60" height="60">
+                            <path
+                                d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3 .3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5 .3-6.2 2.3zm44.2-1.7c-2.9 .7-4.9 2.6-4.6 4.9 .3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM252.8 8c-138.7 0-244.8 105.3-244.8 244 0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1 100-33.2 167.8-128.1 167.8-239 0-138.7-112.5-244-251.2-244z" />
+                        </svg>
+                    </div>
+                    <p>GitHub</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="py-5" id="services">
+        <div class="container text-center" data-aos="fade-up">
+            <h2 class="fw-bold mb-4 titletext">SERVICES</h2>
+            <p class="mx-auto mb-5" style="max-width: 700px;">
+                I help brands and creators bring their ideas to life through web development and design.
+            </p>
+
+            <div class="row g-4 justify-content-center">
+
+                <!-- Service 1 -->
+                <div class="col-12 col-md-4" data-aos="zoom-in">
+                    <div class="service-card p-4 rounded shadow-sm h-100">
+                        <div class="service-icon mb-3">
+                            <i class="bi bi-laptop" style="font-size: 2rem;"></i>
+                        </div>
+                        <h5 class="fw-bold titletext">Responsive Websites</h5>
+                        <p class="mt-2">
+                            Building clean, responsive websites that look great on all devices and screen sizes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="col-12 col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="service-card p-4 rounded shadow-sm h-100">
+                        <div class="service-icon mb-3">
+                            <i class="bi bi-brush" style="font-size: 2rem;"></i>
+                        </div>
+                        <h5 class="fw-bold titletext">UI/UX Design</h5>
+                        <p class="mt-2">
+                            Crafting intuitive and visually appealing user interfaces for web applications.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="col-12 col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="service-card p-4 rounded shadow-sm h-100">
+                        <div class="service-icon mb-3">
+                            <i class="bi bi-braces" style="font-size: 2rem;"></i>
+                        </div>
+                        <h5 class="fw-bold titletext">Website Development</h5>
+                        <p class="mt-2">
+                            Creating functional websites using HTML, CSS, Bootstrap, and beginner-level JavaScript.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="py-5" id="projects" style="background-color: #F5EFE7;">
+        <div class="container titletext">
+            <h2 class="fw-bold text-center mb-5" data-aos="fade-up">PROJECTS</h2>
+
+            <div class="row g-4 justify-content-center">
+
+                <!-- Project 1 -->
+                <div class="col-md-4 d-flex" data-aos="fade-up">
+                    <div class="card project-card shadow-sm h-100">
+                        <img src="barbershop.png" class="card-img-top project-img" alt="Real Estate Website">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">Barbershop Website</h5>
+                            <p class="card-text">A modern, responsive website built to help barbershops stand out
+                                online, communicate quality, and convert visitors into paying customers.</p>
+                            <a href="https://papajed4.github.io/fadehouse/" target="_blank"
+                                class="btn btn-main btn-sm mt-auto">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-md-4 d-flex" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card project-card shadow-sm h-100">
+                        <img src="laundryshop.png" class="card-img-top project-img" alt="School Website">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">Laundry Service Website</h5>
+                            <p class="card-text">A responsive business website built to simplify customer decisions,
+                                highlight service benefits, and encourage bookings.</p>
+                            <a href="https://papajed4.github.io/laundryfresh/" target="_blank"
+                                class="btn btn-main btn-sm mt-auto">Live
+                                Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-md-4 d-flex" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card project-card shadow-sm h-100">
+                        <img src="greenleafuni.png" class="card-img-top project-img" alt="Landing Page">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">Green Leaf University Website</h5>
+                            <p class="card-text">A responsive university website designed to clearly present academic
+                                programs, admissions, and campus information across all devices..</p>
+                            <a href="https://papajed4.github.io/glu/" class="btn btn-main btn-sm mt-auto">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="text-center mt-4">
+                <a href="project.html" class="btn btn-main btn-lg portfolio-btn">
+                    View Full Portfolio
+                    <span class="arrow">→</span>
+                </a>
+            </div>
+
+
+
+        </div>
+    </section>
+
+    <!-- THE VALUE I BRING -->
+    <section class="py-5" id="why-deliver">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-5 titletext" data-aos="fade-up">THE VALUE I BRING</h2>
+            <div class="row g-4 justify-content-center">
+
+                <!-- Card 1 -->
+                <div class="col-12 col-md-4" data-aos="zoom-in">
+                    <div class="card p-4">
+                        <i class="bi bi-speedometer2 display-4 mb-3"></i>
+                        <h5 class="titletext">Fast Delivery</h5>
+                        <p>Projects completed efficiently without compromising quality.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-12 col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card p-4">
+                        <i class="bi bi-award display-4 mb-3"></i>
+                        <h5 class="titletext">High Quality</h5>
+                        <p>Clean, professional designs that work smoothly across devices.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-12 col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card p-4">
+                        <i class="bi bi-people display-4 mb-3"></i>
+                        <h5 class="titletext">Reliable</h5>
+                        <p>Consistent support and communication from start to finish.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="py-5 bg-light-custom">
+        <div class="container">
+
+            <h2 class="text-center mb-5 text-primary-custom fw-bold fade-in titletext">
+                WHAT PEOPLE SAY
+            </h2>
+
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-inner">
+
+                    <!-- SLIDE 1 -->
+                    <div class="carousel-item active">
+                        <div class="row g-4">
+
+                            <div class="col-md-4">
+                                <div class="testimonial-box p-4 bg-white rounded-3 h-100 fade-in text-center">
+                                    <img src="c1.jpg" class="client-photo mb-3" alt="Client">
+                                    <p class="reviewtext">
+                                        “Jed delivered a clean, responsive website exactly as discussed.”
+                                    </p>
+                                    <div class="stars mb-2">★★★★★</div>
+                                    <h5 class="fw-bold mb-0  titletext">— Michael A.</h5>
+                                    <small>Startup Founder</small>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="testimonial-box p-4 bg-white rounded-3 h-100 fade-in text-center">
+                                    <img src="c2.jpg" class="client-photo mb-3" alt="Client">
+                                    <p class="reviewtext">
+                                        “Modern layout, fast delivery, and solid communication throughout.”
+                                    </p>
+                                    <div class="stars mb-2">★★★★★</div>
+                                    <h5 class="fw-bold mb-0 titletext">— Daniel K.</h5>
+                                    <small>Business Owner</small>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="testimonial-box p-4 bg-white rounded-3 h-100 fade-in text-center">
+                                    <img src="c3.jpg" class="client-photo mb-3" alt="Client">
+                                    <p class="reviewtext">
+                                        “Very clean UI and smooth responsiveness. Highly recommended.”
+                                    </p>
+                                    <div class="stars mb-2">★★★★★</div>
+                                    <h5 class="fw-bold mb-0 titletext">— Sarah O.</h5>
+                                    <small>Content Creator</small>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- SLIDE 2 -->
+                    <div class="carousel-item">
+                        <div class="row g-4">
+
+                            <div class="col-md-4">
+                                <div class="testimonial-box p-4 bg-white rounded-3 h-100 fade-in text-center">
+                                    <img src="c4.jpg" class="client-photo mb-3" alt="Client">
+                                    <p class="reviewtext">
+                                        “Professional mindset and strong attention to detail.”
+                                    </p>
+                                    <div class="stars mb-2">★★★★★</div>
+                                    <h5 class="fw-bold mb-0 titletext">— Alex T.</h5>
+                                    <small>Product Manager</small>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="testimonial-box p-4 bg-white rounded-3 h-100 fade-in text-center">
+                                    <img src="c5.jpg" class="client-photo mb-3" alt="Client">
+                                    <p class="reviewtext">
+                                        “The project was delivered fast without sacrificing quality.”
+                                    </p>
+                                    <div class="stars mb-2">★★★★★</div>
+                                    <h5 class="fw-bold mb-0 titletext">— Chris M.</h5>
+                                    <small>Freelancer</small>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="testimonial-box p-4 bg-white rounded-3 h-100 fade-in text-center">
+                                    <img src="c6.jpg" class="client-photo mb-3" alt="Client">
+                                    <p class="reviewtext">
+                                        “Clean code, great structure, and easy collaboration.”
+                                    </p>
+                                    <div class="stars mb-2">★★★★★</div>
+                                    <h5 class="fw-bold mb-0 titletext">— Emma R.</h5>
+                                    <small>UI Designer</small>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- CONTROLS -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="py-5" id="contact">
+        <div class="container text-center titletext">
+            <h2 class="fw-bold mb-4">CONTACT ME</h2>
+            <p class="mb-4">Let’s work together. I’ll reply fast.</p>
+
+            <form id="contact-form" action="https://formspree.io/f/xwpgdkwj" method="POST" class="mx-auto"
+                style="max-width: 600px;">
+
+                <!-- Formspree subject -->
+                <input type="hidden" name="_subject" value="Web Development Project Inquiry">
+
+                <!-- Name -->
+                <input type="text" name="name" class="form-control mb-3" placeholder="Your Name" required>
+
+                <!-- Email -->
+                <input type="email" name="email" class="form-control mb-3" placeholder="Your Email" required>
+
+                <!-- Project Type -->
+                <select name="project_type" class="form-select mb-3" required>
+                    <option value="" disabled selected>What is this about?</option>
+                    <option>Website Project</option>
+                    <option>Freelance Job</option>
+                    <option>Business Collaboration</option>
+                    <option>Other</option>
+                </select>
+
+                <!-- Message -->
+                <textarea name="message" class="form-control mb-3" rows="5" placeholder="Tell me about your project…"
+                    required></textarea>
+
+                <!-- Submit -->
+                <button id="submit-btn" type="submit" class="btn btn-main btn-lg w-100">
+                    Send Message
+                </button>
+            </form>
+
+
+            <!-- DIRECT CONTACT OPTIONS -->
+            <!-- <div class="d-flex justify-content-center gap-4 mt-4 contact-icons">
+                <a href="mailto:papajed4@gmail.com" aria-label="Email">
+                    <i class="bi bi-envelope-fill"></i>
+                </a>
+                <a href="https://wa.me/2347086053139" target="_blank" aria-label="WhatsApp">
+                    <i class="bi bi-whatsapp"></i>
+                </a>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="row align-items-center text-center text-md-start">
+
+                <!-- Left: Name -->
+                <div class="col-md-4 mb-3 mb-md-0 logotext text-light">
+                    <strong>JED</strong>
+                </div>
+
+                <!-- Center: Copyright -->
+                <div class="col-md-4 text-center mb-3 mb-md-0">
+                    © 2025 All Rights Reserved
+                </div>
+
+                <!-- Right: Social Icons -->
+                <div class="col-md-4 text-md-end">
+                    <a href="mailto:papajed4@gmail.com" class="mx-2" aria-label="Email">
+                        <i class="bi bi-envelope-fill"></i>
+                    </a>
+                    <a href="https://wa.me/2347086053139" target="_blank" class="mx-2" aria-label="WhatsApp">
+                        <i class="bi bi-whatsapp"></i>
+                    </a>
+                    <a href="https://github.com/papajed4" target="_blank" class="mx-2" aria-label="GitHub">
+                        <i class="bi bi-github"></i>
+                    </a>
+                    <a href="https://x.com/screwranger" target="_blank" class="mx-2" aria-label="Twitter">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+                    <a href="https://instagram.com/itsalllog1c" target="_blank" class="mx-2" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- SUCCESS MODAL -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-center p-4">
+
+                <div class="modal-body">
+                    <h4 class="fw-bold mb-2">Thank You! 🚀</h4>
+                    <p class="mb-3">
+                        Your message has been sent successfully.
+                        I’ll get back to you as soon as possible.
+                    </p>
+
+                    <button type="button" class="btn btn-dark px-4" data-bs-dismiss="modal">
+                        Close
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 900,
+            once: true
+        });
+
+        const form = document.getElementById("contact-form");
+        const submitBtn = document.getElementById("submit-btn");
+
+        form.addEventListener("submit", async function (e) {
+            e.preventDefault();
+
+            submitBtn.innerText = "Sending...";
+            submitBtn.disabled = true;
+
+            const formData = new FormData(form);
+
+            try {
+                const response = await fetch(form.action, {
+                    method: form.method,
+                    body: formData,
+                    headers: {
+                        Accept: "application/json"
+                    }
+                });
+
+                if (response.ok) {
+                    form.reset();
+
+                    // SHOW SUCCESS MODAL
+                    const modal = new bootstrap.Modal(
+                        document.getElementById("successModal")
+                    );
+                    modal.show();
+                } else {
+                    alert("Something went wrong. Please try again.");
+                }
+            } catch (error) {
+                alert("Network error. Please try again.");
+            } finally {
+                submitBtn.innerText = "Send Message";
+                submitBtn.disabled = false;
+            }
+        });
+    </script>
+
+</body>
+
+</html>

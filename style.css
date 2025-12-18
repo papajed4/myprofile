@@ -1,0 +1,581 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #F5EFE7;
+    scroll-behavior: smooth;
+}
+
+.titletext {
+    font-family: 'Google Sans', sans-serif;
+    font-size: 20px;
+    color: #4a2f1b;
+    font-weight: 700;
+}
+
+/* .insidetext {
+    font-family: 'Sirin Stencil', cursive;
+    font-size: 28px;
+    color: #34281f;
+    font-weight: 700;
+} */
+
+.logotext {
+    font-family: 'Keania One', cursive;
+    font-size: 30px;
+    color: #4a2f1b;
+    font-weight: 700;
+}
+
+.reviewtext {
+    font-family: 'Bad Script', cursive;
+    font-size: 20px;
+    color: #4a2f1b;
+    font-weight: 700;
+}
+
+.fade-in {
+    animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* ================= NAVBAR ================= */
+.custom-nav {
+    background: #f5f1ea;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: #4a2f1b;
+    font-weight: 700;
+}
+
+.navbar-brand:hover {
+    color: #4a2f1b;
+}
+
+.nav-link {
+    color: #4a2f1b;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    opacity: 0.75;
+}
+
+/* CONTACT BUTTON */
+.contact-btn {
+    background: #4a2f1b;
+    color: #f5f1ea;
+    border: 2px solid #4a2f1b;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+    background: #f5f1ea;
+    color: #4a2f1b;
+    border: 2px solid #4a2f1b;
+}
+
+/* ================= HERO ================= */
+.hero {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #3E2A1E, #8B5E3C);
+    color: #F5EFE7;
+    min-height: 100vh;
+    padding-top: 90px;
+    /* navbar clearance */
+    padding-bottom: 10px;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+}
+
+.hero span {
+    color: #F5EFE7;
+}
+
+/* MAIN BUTTON */
+.btn-main {
+    background: #F5EFE7;
+    color: #3E2A1E;
+    border: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-main:hover {
+    background: #3E2A1E;
+    color: #F5EFE7;
+    border: 2px solid #F5EFE7;
+}
+
+/* SOCIAL LINKS */
+.hero-socials {
+    display: flex;
+    gap: 10px;
+}
+
+.hero-socials a {
+    color: #F5EFE7;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 12px;
+    font-size: 25px;
+    transition: all 0.3s ease;
+}
+
+.hero-socials a:hover {
+    transform: translateY(-6px);
+    opacity: 0.85;
+}
+
+/* HERO IMAGE */
+.hero-img {
+    max-width: 80%;
+    border-radius: 18px;
+}
+
+/* ================= ABOUT ================= */
+
+/* About section background */
+#about {
+    overflow: hidden;
+}
+
+#about .overlay {
+    background: rgba(139, 94, 60, 0.65);
+    /* brown fade */
+    z-index: 1;
+}
+
+#about .bg-img {
+    object-fit: cover;
+    z-index: 0;
+}
+
+/* Ensure text is above overlay */
+#about .container {
+    z-index: 2;
+}
+
+/* ================= SERVICES ================= */
+.service-card {
+    background: #f5f1ea;
+    /* cream background */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.service-icon i {
+    color: #8B5E3C;
+    /* brown color */
+    transition: color 0.3s ease;
+}
+
+.service-card:hover .service-icon i {
+    color: #3E2A1E;
+    /* darker brown on hover */
+}
+
+
+/* ================= SKILLS ================= */
+.skill-icon svg {
+    width: 60px;
+    height: 60px;
+    fill: #8B5E3C;
+    /* neutral cream color */
+    transition: all 0.3s ease;
+}
+
+/* Hover colors per brand */
+.col-md-2:hover .skill-icon svg {
+    transform: translateY(-6px);
+    /* subtle lift */
+}
+
+.col-md-2:nth-child(1):hover .skill-icon svg {
+    fill: #E44F26;
+}
+
+/* HTML5 orange */
+.col-md-2:nth-child(2):hover .skill-icon svg {
+    fill: #1572B6;
+}
+
+/* CSS3 blue */
+.col-md-2:nth-child(3):hover .skill-icon svg {
+    fill: #7952B3;
+}
+
+/* Bootstrap purple */
+.col-md-2:nth-child(4):hover .skill-icon svg {
+    fill: #F7DF1E;
+}
+
+/* JS yellow */
+.col-md-2:nth-child(5):hover .skill-icon svg {
+    fill: #181717;
+}
+
+/* GitHub black */
+
+/* Optional: center text under icon nicely */
+.skill-icon+p {
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+
+/* ================= PROJECTS ================= */
+.project-card {
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fff;
+    max-height: 98%;
+    /* card stays white on cream background */
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.project-img {
+    border-radius: 12px;
+    object-fit: cover;
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.btn-main {
+    background-color: #8B5E3C;
+    /* dark brown */
+    color: #fff;
+    border: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-main:hover {
+    background-color: #fff;
+    color: #8B5E3C;
+    border: 2px solid #8B5E3C;
+}
+
+/* Portfolio Button */
+.portfolio-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-btn .arrow {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+/* Hover effect */
+.portfolio-btn:hover {
+    transform: translateY(-4px);
+    /* subtle lift */
+    box-shadow: 0 10px 25px rgba(62, 42, 30, 0.25);
+}
+
+.portfolio-btn:hover .arrow {
+    transform: translateX(6px);
+    /* arrow slides right */
+}
+
+/* ================= WHY DELIVER ================= */
+#why-deliver .card {
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fff;
+    border-radius: 12px;
+}
+
+#why-deliver .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+#why-deliver i {
+    transition: transform 0.3s ease;
+}
+
+#why-deliver .card:hover i {
+    transform: scale(1.2);
+}
+
+
+/* ================= TESTIMONIALS ================= */
+
+/* Avatar */
+.client-photo {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #8B5E3C;
+}
+
+/* Stars */
+.stars {
+    font-size: 1.2rem;
+    color: #f4b400;
+    letter-spacing: 3px;
+}
+
+/* Card hover */
+.testimonial-box {
+    transition: 0.3s ease;
+}
+
+.testimonial-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+}
+
+/* Carousel arrows at ends */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 40px;
+    color: #8B5E3C;
+
+}
+
+.carousel-control-prev {
+    left: -50px;
+}
+
+.carousel-control-next {
+    right: -50px;
+}
+
+/* Custom carousel arrows */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #3e2a1e;
+    /* dark brown */
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background-size: 55% 55%;
+}
+
+/* Optional hover effect */
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+    background-color: #2a1c14;
+}
+
+/* Contact form states */
+.form-control:focus {
+    border-color: #3e2a1e;
+    box-shadow: 0 0 0 0.15rem rgba(62, 42, 30, 0.25);
+}
+
+#submit-btn.loading {
+    pointer-events: none;
+    opacity: 0.75;
+}
+
+/* CONTACT SECTION */
+#contact {
+    background-color: #F5EFE7;
+    /* same cream */
+}
+
+/* Inputs */
+#contact .form-control,
+#contact .form-select {
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    padding: 0.8rem 1rem;
+}
+
+#contact .form-control:focus,
+#contact .form-select:focus {
+    border-color: #3e2a1e;
+    box-shadow: 0 0 0 0.15rem rgba(62, 42, 30, 0.15);
+}
+
+/* Contact icons */
+.contact-icons i {
+    font-size: 1.5rem;
+    color: #3e2a1e;
+    transition: 0.3s ease;
+}
+
+.contact-icons i:hover {
+    color: #000;
+    transform: translateY(-3px);
+}
+
+/* SUCCESS MODAL THEME */
+.success-modal {
+    background: #fff8e7;
+    border-radius: 14px;
+    border: none;
+}
+
+.success-modal h4 {
+    color: #3e2a1e;
+}
+
+.success-modal p {
+    color: #555;
+}
+
+
+/* Contact icons */
+.contact-icons a {
+    font-size: 1.8rem;
+    color: #3e2a1e;
+    /* dark brown */
+    transition: all 0.3s ease;
+}
+
+.contact-icons a:hover {
+    color: #8b5e3c;
+    /* lighter brown */
+    transform: translateY(-4px);
+}
+
+
+/* ================= FOOTER ================= */
+footer {
+    background: #3E2A1E;
+    color: #F5EFE7;
+    padding: 25px 0;
+    font-size: 14px;
+}
+
+footer a {
+    color: #F5EFE7;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #8B5E3C;
+}
+
+footer a:hover {
+    color: #8B5E3C;
+    transform: translateY(-2px);
+}
+
+footer a {
+    font-size: 18px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer div a:hover {
+    transform: translateY(-10px);
+}
+
+/* Brand hovers */
+footer a[href*="gmail"]:hover,
+footer a[href^="mailto"]:hover {
+    color: #ea4335;
+}
+
+footer a[href*="wa.me"]:hover {
+    color: #25d366;
+}
+
+footer a[href*="github"]:hover {
+    color: #ffffff;
+}
+
+footer a[href*="twitter"]:hover,
+footer a[href*="x.com"]:hover {
+    color: #1da1f2;
+}
+
+footer a[href*="instagram"]:hover {
+    color: #e4405f;
+}
+
+/* ================= FOOTER ICON DROP BOUNCE ================= */
+footer a {
+    font-size: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.25s ease, color 0.3s ease;
+}
+
+/* Hover: lift only */
+footer a:hover {
+    transform: translateY(-6px);
+}
+
+/* When cursor leaves → bounce drop */
+footer a:not(:hover) {
+    animation: dropBounce 0.6s ease;
+}
+
+/* Drop bounce animation */
+@keyframes dropBounce {
+    0% {
+        transform: translateY(-6px);
+    }
+
+    35% {
+        transform: translateY(3px);
+    }
+
+    60% {
+        transform: translateY(-2px);
+    }
+
+    80% {
+        transform: translateY(1px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
